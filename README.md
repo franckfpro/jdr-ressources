@@ -26,6 +26,7 @@
 ---
 
 - [scenariotheque (Scenarios de jeux de roles)](https://www.scenariotheque.org/)
+- [univers de fiction](https://fr.wikipedia.org/wiki/Cat%C3%A9gorie:Univers_de_fiction)
 
 ---
 

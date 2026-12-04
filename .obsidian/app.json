@@ -2,7 +2,7 @@
   "pdfExportSettings": {
     "pageSize": "A4",
     "landscape": false,
-    "margin": "2",
-    "downscalePercent": 63
+    "margin": "1",
+    "downscalePercent": 64
   }
 }
